@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Broadcast_Executor</string>
+    <string name="broadcast_dinamico">Broadcast Dinámico</string>
+    <string name="broadcast_dinamico_modo_avion">Broadcast Dinámico: Modo Avión</string>
+</resources>
