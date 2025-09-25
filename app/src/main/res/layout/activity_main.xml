@@ -26,16 +26,17 @@
             android:layout_marginLeft="120dp"/>
 
         <TextView
+            android:id="@+id/tvEstado"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/broadcast_dinamico_modo_avion"
-            android:textColor="@color/white"
+            android:layout_marginLeft="103dp"
+            android:layout_marginTop="170dp"
             android:shadowColor="@color/black"
             android:shadowRadius="30"
+            android:text="@string/broadcast_dinamico_modo_avion"
+            android:textColor="@color/white"
             android:textSize="15sp"
-            android:textStyle="bold"
-            android:layout_marginTop="170dp"
-            android:layout_marginLeft="103dp"/>
+            android:textStyle="bold" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

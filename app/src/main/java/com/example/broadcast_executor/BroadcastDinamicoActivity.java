@@ -8,6 +8,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.Bundle;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -15,11 +16,15 @@ import androidx.appcompat.app.AppCompatActivity;
 public class BroadcastDinamicoActivity extends AppCompatActivity{
 
     private static final int JOB_ID = 1;
+    TextView tvEstado;
+
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        tvEstado = findViewById(R.id.tvEstado);
     }
 
     private BroadcastReceiver airplaneReceiver = new BroadcastReceiver() {
@@ -29,8 +34,10 @@ public class BroadcastDinamicoActivity extends AppCompatActivity{
             String mensaje;
             if (isAirplaneModeOn){
                 mensaje = "Modo avión activado";
+                tvEstado.setText(mensaje);
             }else{
                 mensaje = "Modo avión desactivado";
+                tvEstado.setText(mensaje);
             }
             Toast.makeText(context, mensaje, Toast.LENGTH_SHORT).show();
             JobInfo jobInfo = getJobInfo(BroadcastDinamicoActivity.this);
